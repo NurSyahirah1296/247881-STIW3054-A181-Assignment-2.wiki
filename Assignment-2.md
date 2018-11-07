@@ -1,23 +1,23 @@
-**Output : **
+Output : 
 
 ![](https://github.com/NurSyahirah1296/247881-STIW3054-A181-Assignment-2/blob/master/Screenshot_1.png)
 
-**Output PDF : **
+Output PDF : 
 
 ![](https://github.com/NurSyahirah1296/247881-STIW3054-A181-Assignment-2/blob/master/Screenshot_2.png)
 
-**Class Diagram :** 
+Class Diagram : 
 
 ![](https://github.com/NurSyahirah1296/247881-STIW3054-A181-Assignment-2/blob/master/Class%20Diagram.png)
 
-**Video Presentation : **
+Video Presentation : 
 
-**Jar : **
+Jar : 
 
 * [https://mvnrepository.com/artifact/com.itextpdf/kernel](itextpdf)
 * [https://mvnrepository.com/artifact/org.apache.poi/poi/4.0.0](Apache POI)
 
-**References : **
+References : 
 
 * https://www.quora.com/How-do-I-read-data-from-a-webpage-to-an-Excel-sheet-with-Java-code
 * https://www.callicoder.com/java-read-excel-file-apache-poi/
