@@ -14,8 +14,7 @@ Video Presentation :
 
 Jar : 
 
-* [itextpdf]([https://mvnrepository.com/artifact/com.itextpdf/kernel](itextpdf))
-* [Apache POI]([https://mvnrepository.com/artifact/org.apache.poi/poi/4.0.0](Apache POI))
+* [Apache POI](https://mvnrepository.com/artifact/org.apache.poi/poi/4.0.0)
 
 References : 
 
